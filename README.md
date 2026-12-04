@@ -51,7 +51,4 @@ No hay que instalar nada. Funciona mejor en Chrome o Edge desde un computador.
 3. Descomprímelo y en Unity Hub haz clic en **Add → Add project from disk**.
 4. Abre la escena `Assets/Scenes/MenuPrincipal` y presiona **Play**.
 
-## Créditos
 
-- Desarrollado por: Sara Vanessa Barrera Taborda
-- Clase de desarrollo de videojuegos en Unity
